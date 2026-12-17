@@ -1,0 +1,461 @@
+
+/* =========================================
+   CONFIGURAÇÕES GERAIS
+========================================= */
+
+html {
+    scroll-behavior: smooth;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Helvetica, Arial, sans-serif;
+    background-color: #d9c8b4;
+    color: #593e1c;
+    width: 100%;
+    overflow-x: hidden;
+}
+
+/* =========================================
+   CABEÇALHO
+========================================= */
+
+.topo {
+    background-color: #593e1c;
+    color: #d9c8b4;
+
+    padding: 12px 25px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+    min-height: 80px;
+    gap: 15px;
+}
+
+.topo img {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+}
+
+.topo h1 {
+    font-size: 1.8rem;
+    margin-right: auto;
+}
+
+/* =========================================
+   MENU DE NAVEGAÇÃO
+========================================= */
+
+.menu {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.menu a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1rem;
+    transition: color 0.3s;
+}
+
+.menu a:hover {
+    color: #d9c8b4;
+}
+
+/* =========================================
+   CONTAINER PRINCIPAL
+========================================= */
+
+.container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 25px 20px;
+}
+
+/* =========================================
+   SEÇÕES DA LOJA
+========================================= */
+
+.secao-loja {
+    margin-bottom: 50px;
+    scroll-margin-top: 110px;
+}
+
+.secao-loja h2 {
+    margin-bottom: 20px;
+
+    border-left: 5px solid #593e1c;
+    padding-left: 10px;
+
+    font-size: 1.6rem;
+}
+
+/* =========================================
+   GRADE DE PRODUTOS
+========================================= */
+
+.grade-produto {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
+/* =========================================
+   CARDS DOS PRODUTOS
+========================================= */
+
+.card {
+    background-color: #593e1c;
+    color: #d9c8b4;
+
+    padding: 10px;
+    border-radius: 8px;
+
+    text-align: center;
+
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    min-width: 0;
+
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card img {
+    height: 340px;
+    width: 340px;
+    border-radius: 4px;
+    margin-bottom: 10px;
+}
+
+.card h3 {
+    font-size: 1.2rem;
+    margin-bottom: 8px;
+}
+
+/* =========================================
+   CORES DOS PREÇOS POR CATEGORIA
+========================================= */
+
+/* Moda Feminina */
+
+.rosa .preco {
+    color: #FF8DA1;
+}
+
+/* Moda Masculina */
+
+.azul .preco {
+    color: #0000FF;
+}
+
+/* Moda Infantil */
+
+.verde .preco {
+    color: #008000;
+}
+
+/* Moda Pet */
+
+.marrom .preco {
+    color: #895129;
+}
+
+/* =========================================
+   ESTILIZAÇÃO DOS PREÇOS
+========================================= */
+
+.preco {
+    font-size: 1.2rem;
+    font-weight: bold;
+
+    margin-bottom: 12px;
+    margin-top: 2px;
+}
+
+/* =========================================
+   BOTÃO VER PRODUTO
+========================================= */
+
+.btn-comprar {
+    text-decoration: none;
+
+    color: #593e1c;
+
+    display: inline-block;
+
+    padding: 10px 20px;
+
+    border-radius: 5px;
+
+    font-size: 0.9rem;
+    font-weight: bold;
+
+    background-color: #d9c8b4;
+
+    margin-top: auto;
+
+    transition: background-color 0.3s;
+}
+
+.btn-comprar:hover {
+    background-color: #ffffff;
+    cursor: pointer;
+}
+
+/* =========================================
+   RODAPÉ
+========================================= */
+
+footer {
+    background-color: #593e1c;
+    color: #d9c8b4;
+
+    padding: 25px;
+    text-align: center;
+}
+
+/* =========================================
+   TABLETS
+   Até 1024px
+========================================= */
+
+@media screen and (max-width: 1024px) {
+
+    .topo {
+        padding: 12px 18px;
+    }
+
+    .topo h1 {
+        font-size: 1.5rem;
+    }
+
+    .menu {
+        gap: 12px;
+    }
+
+    .menu a {
+        font-size: 0.9rem;
+    }
+
+    .grade-produto {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+/* =========================================
+   CELULARES
+   Até 768px
+========================================= */
+
+@media screen and (max-width: 768px) {
+
+    /* Cabeçalho */
+
+    .topo {
+        min-height: auto;
+
+        padding: 12px;
+
+        display: flex;
+        flex-direction: row;
+
+        justify-content: center;
+        align-items: center;
+
+        gap: 10px;
+    }
+
+    .topo img {
+        width: 45px;
+        height: 45px;
+    }
+
+    .topo h1 {
+        font-size: 1.4rem;
+        margin: 0;
+    }
+
+    /* Menu */
+
+    .menu {
+        width: 100%;
+
+        display: flex;
+        flex-wrap: wrap;
+
+        justify-content: center;
+        align-items: center;
+
+        gap: 12px 18px;
+    }
+
+    .menu a {
+        font-size: 0.85rem;
+    }
+
+    /* Container */
+
+    .container {
+        padding: 20px 15px;
+    }
+
+    /* Títulos */
+
+    .secao-loja h2 {
+        font-size: 1.4rem;
+    }
+
+    /* Produtos */
+
+    .grade-produto {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .card {
+        padding: 8px;
+    }
+
+    .card img {
+        width: 100%;
+        aspect-ratio: 1 / 1;
+        object-fit: contain;
+    }
+
+    .card h3 {
+        font-size: 1rem;
+    }
+
+    .preco {
+        font-size: 1.05rem;
+    }
+
+    .btn-comprar {
+        padding: 9px 12px;
+        font-size: 0.85rem;
+    }
+
+}
+
+/* =========================================
+   CELULARES PEQUENOS
+   Até 480px
+========================================= */
+
+@media screen and (max-width: 480px) {
+
+    .topo {
+        padding: 10px 8px;
+        gap: 8px;
+    }
+
+    .topo img {
+        width: 38px;
+        height: 38px;
+    }
+
+    .topo h1 {
+        font-size: 1.2rem;
+    }
+
+    .menu {
+        gap: 10px 12px;
+    }
+
+    .menu a {
+        font-size: 0.78rem;
+    }
+
+    .container {
+        padding: 18px 10px;
+    }
+
+    .secao-loja {
+        margin-bottom: 35px;
+        scroll-margin-top: 120px;
+    }
+
+    .secao-loja h2 {
+        font-size: 1.25rem;
+        margin-bottom: 15px;
+    }
+
+    .grade-produto {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .card {
+        padding: 7px;
+    }
+
+    .card h3 {
+        font-size: 0.9rem;
+    }
+
+    .preco {
+        font-size: 1rem;
+    }
+
+    .btn-comprar {
+        padding: 9px 8px;
+        font-size: 0.8rem;
+    }
+
+}
+
+/* =========================================
+   CELULARES MUITO PEQUENOS
+   Até 360px
+========================================= */
+
+@media screen and (max-width: 360px) {
+
+    .topo h1 {
+        font-size: 1.05rem;
+    }
+
+    .menu a {
+        font-size: 0.72rem;
+    }
+
+    .grade-produto {
+        gap: 8px;
+    }
+
+    .card h3 {
+        font-size: 0.82rem;
+    }
+
+    .btn-comprar {
+        font-size: 0.75rem;
+        padding: 8px 5px;
+    }
+
+}
